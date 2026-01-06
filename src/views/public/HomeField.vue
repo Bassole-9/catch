@@ -69,7 +69,7 @@ const options = {
 .bloc-home1{
     padding:2rem;
     border-radius:10px;
-    background:blue;
+    background:rgb(66, 66, 82);
     margin-bottom:2rem;
     width: 100%;
     text-align: center;
