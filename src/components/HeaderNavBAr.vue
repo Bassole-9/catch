@@ -12,8 +12,12 @@
               />
           </form>
         </div>
+      
         <div class="menu">
-          <RouterLink class="noir" to="/">Catch WWE</RouterLink>
+          <div>
+          <h1>Bienvenue Sur le site de Streamin de la WWE Smackdown VS RAw </h1>
+        </div>
+          <RouterLink class="noir" to="/">Catch Attaque </RouterLink>
         </div>
       </nav>
     </header>
@@ -40,11 +44,12 @@
       display: flex;
       justify-content: space-around;
       align-items: center;
-      background-color: gray;
-      padding: 1rem;
+      background-color: black;
+      padding: 3rem;
       border-radius: 15px;
       margin: 10px;
-      margin-bottom:3rem
+      margin-bottom:3rem;
+      color:white
     }
     .logo{
       height: 4rem;
@@ -61,9 +66,9 @@
       text-decoration: underline;
       text-decoration-thickness: 2px;
       text-underline-offset: 10px;
-      text-decoration-color: black; /* Change la couleur du soulignement */
+      text-decoration-color: blue; /* Change la couleur du soulignement */
       font-weight: bold;
-      color:rgb(38, 14, 175);
+      color:white
     }
 
     .btn-head{
